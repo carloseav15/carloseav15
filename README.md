@@ -25,6 +25,14 @@ I coordinate coding agents and use ChatGPT, Claude and Gemini to plan and review
 | [Digicorp](https://www.carlos-arancibia.com/case-studies/digicorp) | An online ordering platform serving 3,000+ daily B2B clients. I also led Android and iOS development for DigiApp, which reached 10,000+ Android downloads. |
 | [Octopus at V@COMM](https://www.carlos-arancibia.com/case-studies/octopus) | Payment APIs, Android receipt printing and daily settlement for two credit unions handling about 1,000 utility payments a day. |
 
+## Grand Tour 1-2-3 · Pokémon Fan Project
+
+How do you keep the same team across three regions without overwriting local progress? I’m exploring that question in a private browser RPG built with TypeScript and Canvas. I design the rules, coordinate AI coding agents and review Playwright tests for travel and save recovery.
+
+[Engineering case study](https://www.carlos-arancibia.com/case-studies/grand-tour) · [Save architecture diagram on GitHub](https://github.com/carloseav15/grand-tour-showcase)
+
+Unofficial, non-commercial fan project. Only documentation is public. The game, source code and assets remain private.
+
 ## Public code
 
 - [**PlayFit Intelligence Lab**](https://github.com/carloseav15/playfit-intelligence-lab) — An experimental workspace for exploring game catalog quality and player preferences.

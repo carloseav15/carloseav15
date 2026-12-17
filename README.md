@@ -23,6 +23,8 @@ I build tools for the people who take orders, dispatch technicians and reconcile
 
 ## Public code
 
+- [**PlayFit Intelligence Lab**](https://github.com/carloseav15/playfit-intelligence-lab) — A hybrid game recommender with rule-based and LLM-generated explanations for why a game fits a player's tastes.
+- [**PlayFit**](https://github.com/carloseav15/playfit) — A local-first game discovery prototype for the web, with native [Android](https://github.com/carloseav15/playfit-android) and [iOS](https://github.com/carloseav15/playfit-ios) showcases.
 - [**Portfolio**](https://github.com/carloseav15/next-portfolio-starter) — Next.js, React and TypeScript with MDX case studies, shared résumé data and Playwright tests.
 - [**Engage Pulse**](https://github.com/carloseav15/engage-pulse) — An Android sample using Kotlin, Jetpack Compose, Room and Paging 3 for an offline-first feed.
 
